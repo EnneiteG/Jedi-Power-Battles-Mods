@@ -4,9 +4,17 @@ Ce dépôt rassemble les mods du jeu, à raison d’un dossier par mod.
 
 ## Installer un mod
 
-Dans [Battle Mod Manager](https://github.com/EnneiteG/Battle-Mod-Manager),
-ajoutez le dossier du mod voulu. Pour voir tous les mods, vous pouvez aussi
-suivre la racine du dépôt comme **répertoire de mods**.
+Utilisez **Battle Mod Manager** pour installer les mods sous Windows. Son
+[dépôt GitHub](https://github.com/EnneiteG/Battle-Mod-Manager) contient le code
+source et le guide du gestionnaire.
+
+1. Téléchargez `Battle-Mod-Manager.exe` depuis la [dernière version du gestionnaire](https://github.com/EnneiteG/Battle-Mod-Manager/releases/latest).
+2. Lancez-le, sélectionnez le dossier d’installation du jeu, puis cliquez sur
+   **Ajouter un mod…** et choisissez le dossier du mod voulu.
+3. Fermez le jeu, cochez le mod dans la liste et cliquez sur **Installer**.
+
+Pour retrouver tous les mods dans le gestionnaire, vous pouvez aussi suivre
+la racine de ce dépôt comme **répertoire de mods**.
 
 Le pack [Correctifs combinés](Correctifs%20combines%20-%20Jedi%20Power%20Battles/)
 regroupe les corrections AMP, audio FED, Force d’Adi Gallia et celles de Ruins
