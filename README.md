@@ -1,37 +1,33 @@
-# Mods pour Star Wars: Episode I – Jedi Power Battles
+# Mods for Star Wars: Episode I – Jedi Power Battles
 
-Ce dépôt rassemble les mods du jeu, à raison d’un dossier par mod.
+**English** | [Français](README.fr.md)
 
-## Installer un mod
+This repository contains mods for the game, with one folder per mod.
 
-### Avec Battle Mod Manager
+## Install a mod
 
-Utilisez **Battle Mod Manager** pour installer les mods sous Windows. Son
-[dépôt GitHub](https://github.com/EnneiteG/Battle-Mod-Manager) contient le code
-source et le guide du gestionnaire.
+### With Battle Mod Manager
 
-1. Téléchargez `Battle-Mod-Manager.exe` depuis la [dernière version du gestionnaire](https://github.com/EnneiteG/Battle-Mod-Manager/releases/latest).
-2. Lancez-le, sélectionnez le dossier d’installation du jeu, puis cliquez sur
-   **Ajouter un mod…** et choisissez le dossier du mod voulu.
-3. Fermez le jeu, cochez le mod dans la liste et cliquez sur **Installer**.
+[Battle Mod Manager](https://github.com/EnneiteG/Battle-Mod-Manager) is a Windows tool for installing mods. Its GitHub repository includes the source code and user guide.
 
-Pour retrouver tous les mods dans le gestionnaire, vous pouvez aussi suivre
-la racine de ce dépôt comme **répertoire de mods**.
+1. Download `Battle-Mod-Manager.exe` from the [latest release](https://github.com/EnneiteG/Battle-Mod-Manager/releases/latest).
+2. Launch the manager and select your game installation folder. Click **Add a mod…** and choose the folder of the mod you want to install.
+3. Close the game, check the mod in the list, and click **Install**.
 
-### À la main, sans gestionnaire
+To see all the mods in the manager, you can also have it watch the root of this repository as a mod directory.
 
-Pour les mods qui contiennent un dossier `res/` à leur racine :
+### Manually, without a mod manager
 
-1. Fermez le jeu et ouvrez son dossier d’installation (celui qui contient `game.exe` et `res/`).
-2. Repérez les fichiers du mod dans le `res/` du jeu. Sauvegardez ceux qui vont être remplacés en conservant leurs chemins, et notez ceux que le mod va ajouter.
-3. Copiez le dossier `res/` **du mod** à côté de `game.exe`. Acceptez la fusion avec le dossier `res/` existant et le remplacement des fichiers concernés. Par exemple, `PowerUp_PS1/res/MODEL/check.bmd` doit se retrouver dans `res/MODEL/check.bmd` du jeu.
+Use this method for mods that have a `res/` folder at the top level:
 
-Pour désinstaller le mod, fermez le jeu, restaurez les fichiers sauvegardés et retirez uniquement les fichiers ajoutés par ce mod.
+1. Close the game and open its installation folder (the one containing `game.exe` and `res/`).
+2. Compare the mod’s `res/` folder with the game’s. Back up any files the mod will replace, keeping their folder structure, and note which files the mod will add.
+3. Copy the mod’s `res/` folder into the folder containing `game.exe`. Merge it with the existing `res/` folder and allow the matching files to be replaced. For example, `PowerUp_PS1/res/MODEL/check.bmd` goes in the game as `res/MODEL/check.bmd`.
 
-**Cas particulier :** le pack [Correctifs combinés](Correctifs%20combines%20-%20Jedi%20Power%20Battles/) regroupe les corrections AMP, audio FED, Force d’Adi Gallia et celles de Ruins pour la version GOG Windows 1.0 Patch 1. Il utilise un manifeste `powerbattle-patch.json` pour modifier `game.exe` et `gungan.cad`. Une simple copie du dossier `files/` n’applique pas ces corrections ; utilisez Battle Mod Manager pour installer ce pack.
+To uninstall the mod, close the game, restore your backups, and remove only the files that the mod added.
 
-## Ajouter un mod au dépôt
+**Exception:** The [Combined Fixes pack](Correctifs%20combines%20-%20Jedi%20Power%20Battles/) includes the AMP, FED audio, Adi Gallia Force, and Ruins fixes for GOG Windows 1.0 Patch 1. It uses `powerbattle-patch.json` to patch `game.exe` and `gungan.cad`. Copying the `files/` folder alone does not apply those fixes; use Battle Mod Manager to install this pack.
 
-Créez un dossier à la racine, au nom du mod, et placez-y le pack tel qu’il
-doit être importé par le gestionnaire. Conservez les chemins des ressources
-du jeu (par exemple `res/model/`).
+## Add a mod to the repository
+
+Create a folder at the repository root, name it after the mod, and put the files inside it as they should be imported by the manager. Keep the game’s resource paths intact (for example, `res/model/`).
