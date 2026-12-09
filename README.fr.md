@@ -15,14 +15,6 @@ Ce dépôt rassemble les mods du jeu, à raison d’un dossier par mod.
 
 Battle Mod Manager identifie les mods par leur nom de dossier. Si l’un de ces mods est déjà actif sous son ancien nom, désinstallez l’ancienne entrée dans le gestionnaire avant d’installer la nouvelle.
 
-## Mods de Chaupatates
-
-[Chaupatates](https://www.nexusmods.com/profile/Chaupatates/mods) est l’auteur de ces trois mods :
-
-- [Adi Gallia PS1 - Chaupatates](Adi%20Gallia%20PS1%20-%20Chaupatates/)
-- [Obi-Wan PS1 - Chaupatates](Obi-Wan%20PS1%20-%20Chaupatates/)
-- [Voix françaises - Chaupatates](Voix%20fran%C3%A7aises%20-%20Chaupatates/) — [page originale sur Nexus Mods](https://www.nexusmods.com/starwarsepisode1jedipowerbattles/mods/5)
-
 ## Installer un mod
 
 ### Avec Battle Mod Manager
