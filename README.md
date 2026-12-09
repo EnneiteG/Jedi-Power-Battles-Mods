@@ -4,6 +4,14 @@
 
 This repository contains mods for the game, with one folder per mod.
 
+## Mods by Chaupatate
+
+Chaupatate ([Chaupatates on Nexus Mods](https://www.nexusmods.com/profile/Chaupatates/mods)) created these three mods:
+
+- [Adi Gallia PS1](Adi%20Gallia%20PS1/)
+- [Obi-Wan PS1](Obi-Wan%20PS1/)
+- [French voices](Voix%20fran%C3%A7aises%20-%20Chaupatate/) — [original release on Nexus Mods](https://www.nexusmods.com/starwarsepisode1jedipowerbattles/mods/5)
+
 ## Install a mod
 
 ### With Battle Mod Manager

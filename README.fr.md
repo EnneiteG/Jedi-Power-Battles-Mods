@@ -4,6 +4,14 @@
 
 Ce dépôt rassemble les mods du jeu, à raison d’un dossier par mod.
 
+## Mods de Chaupatate
+
+Chaupatate ([Chaupatates sur Nexus Mods](https://www.nexusmods.com/profile/Chaupatates/mods)) est l’auteur de ces trois mods :
+
+- [Adi Gallia PS1](Adi%20Gallia%20PS1/)
+- [Obi-Wan PS1](Obi-Wan%20PS1/)
+- [Voix françaises](Voix%20fran%C3%A7aises%20-%20Chaupatate/) — [page originale sur Nexus Mods](https://www.nexusmods.com/starwarsepisode1jedipowerbattles/mods/5)
+
 ## Installer un mod
 
 ### Avec Battle Mod Manager
