@@ -1,5 +1,6 @@
 *.bmd binary
 *.fbx binary
+*.j3d binary
 *.ogg binary
 *.png binary
 *.tga binary

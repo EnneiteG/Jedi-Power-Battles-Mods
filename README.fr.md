@@ -42,6 +42,7 @@ Pour les mods qui contiennent un dossier `res/` à leur racine :
 Pour désinstaller le mod, fermez le jeu, restaurez les fichiers sauvegardés et retirez uniquement les fichiers ajoutés par ce mod.
 
 **Cas particulier :** [Fixes - Gameplay and Audio](Fixes%20-%20Gameplay%20and%20Audio/) regroupe les corrections AMP, audio FED, Force d’Adi Gallia et celles de Ruins pour la version GOG Windows 1.0 Patch 1. Il utilise un manifeste `powerbattle-patch.json` pour modifier `game.exe` et `gungan.cad`. Une simple copie du dossier `files/` n’applique pas ces corrections ; utilisez Battle Mod Manager pour installer ce pack.
+Le pack remplace aussi `res/level/W3D/ruins.j3d` par la version modifiée des collisions du niveau Ruins.
 
 **Models - PS1 Power-Up** nécessite aussi le gestionnaire : son patch relie le jeu au module de rendu des sprites. Il remplace sous le même nom l’ancien pack qui ne changeait que le checkpoint. Si vous aviez copié `res/MODEL/check.bmd` à la main, restaurez d’abord le modèle original depuis votre sauvegarde.
 
