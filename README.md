@@ -7,12 +7,13 @@ This repository contains mods for the game, with one folder per mod.
 ## Mod catalog
 
 - [Fixes - Gameplay and Audio](Fixes%20-%20Gameplay%20and%20Audio/)
+- [Gameplay - Palette des sabres](Gameplay%20-%20Palette%20des%20sabres/) — Cycle through seven blade colors for the seven playable lightsaber wielders on GOG Windows Patch 1. Press **K** on the character select screen (**X** on an Xbox controller). Install with Battle Mod Manager **0.1.7** or later. Works with the original menu and **PS1 Character Select R11**.
 - [Levels - Trade Federation Ship Enhancements](Levels%20-%20Trade%20Federation%20Ship%20Enhancements/)
 - [Models - PS1 Power-Up](Models%20-%20PS1%20Power-Up/) — camera-facing PS1 sprites for 15 power-up types on GOG Windows Patch 1. Install with Battle Mod Manager; it can be enabled alongside **Fixes - Gameplay and Audio**.
 - [UI - Character Select Background](UI%20-%20Character%20Select%20Background/)
 - [UI - Classic Intro and Menu Colors](UI%20-%20Classic%20Intro%20and%20Menu%20Colors/)
 - [UI - Enhanced Interface](UI%20-%20Enhanced%20Interface/)
-- [UI - PS1 Character Select](UI%20-%20PS1%20Character%20Select/) — Solo/co-op character select for GOG Windows Patch 1. The camera pans from the five Council Jedi to arcs of up to seven characters in the same room, with padlocks marking unavailable places. To combine with **Fixes - Gameplay and Audio**, import this folder in Battle Mod Manager **0.1.7** or later. Each mod can be toggled separately, including **Models - PS1 Power-Up**.
+- [UI - PS1 Character Select](UI%20-%20PS1%20Character%20Select/) — Solo/co-op character select for GOG Windows Patch 1. The camera pans from the five Council Jedi to arcs of up to seven characters in the same room, with padlocks marking unavailable places. **R11** shows green and yellow blades on Ki-Adi-Mundi and both ends of Darth Maul’s saber when those colors are selected. To combine with **Fixes - Gameplay and Audio**, import this folder in Battle Mod Manager **0.1.7** or later. Each mod can be toggled separately, including **Models - PS1 Power-Up**.
 
 Battle Mod Manager uses folder names to identify mods. If you already have one of these mods active under its old name, uninstall the old entry in the manager before installing the renamed one.
 
