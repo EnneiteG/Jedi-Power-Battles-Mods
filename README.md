@@ -12,6 +12,7 @@ This repository contains mods for the game, with one folder per mod.
 - [UI - Character Select Background](UI%20-%20Character%20Select%20Background/)
 - [UI - Classic Intro and Menu Colors](UI%20-%20Classic%20Intro%20and%20Menu%20Colors/)
 - [UI - Enhanced Interface](UI%20-%20Enhanced%20Interface/)
+- [UI - PS1 Character Select](UI%20-%20PS1%20Character%20Select/) — Solo/co-op character select for GOG Windows Patch 1. The camera pans from the five Council Jedi to arcs of up to seven characters in the same room, with padlocks marking unavailable places. To combine with **Fixes - Gameplay and Audio**, import this folder in Battle Mod Manager **0.1.7** or later. Each mod can be toggled separately, including **Models - PS1 Power-Up**.
 
 Battle Mod Manager uses folder names to identify mods. If you already have one of these mods active under its old name, uninstall the old entry in the manager before installing the renamed one.
 

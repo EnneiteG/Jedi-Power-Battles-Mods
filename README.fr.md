@@ -12,6 +12,7 @@ Ce dépôt rassemble les mods du jeu, à raison d’un dossier par mod.
 - [UI - Character Select Background](UI%20-%20Character%20Select%20Background/) : fond de sélection des personnages.
 - [UI - Classic Intro and Menu Colors](UI%20-%20Classic%20Intro%20and%20Menu%20Colors/) : couleurs classiques de l’intro et du menu.
 - [UI - Enhanced Interface](UI%20-%20Enhanced%20Interface/) : interface améliorée.
+- [UI - PS1 Character Select](UI%20-%20PS1%20Character%20Select/) : sélection solo/duo dans une salle du Conseil panoramique. Les cinq Jedi occupent le premier arc ; les suivants accueillent jusqu’à sept personnages, avec un cadenas aux places verrouillées. Pour GOG Windows Patch 1. Pour le combiner avec **Fixes - Gameplay and Audio**, utiliser Battle Mod Manager **0.1.7** ou ultérieur et importer cette version du dossier. Les deux mods restent activables séparément ; **Models - PS1 Power-Up** peut aussi être coché.
 
 Battle Mod Manager identifie les mods par leur nom de dossier. Si l’un de ces mods est déjà actif sous son ancien nom, désinstallez l’ancienne entrée dans le gestionnaire avant d’installer la nouvelle.
 
