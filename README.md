@@ -7,8 +7,10 @@ This repository contains mods for the game, with one folder per mod.
 ## Mod catalog
 
 - [Fixes - Gameplay and Audio](Fixes%20-%20Gameplay%20and%20Audio/)
+- [Fixes - RUINS 2025](Fixes%20-%20RUINS%202025/) — Standalone jump fix for the 2025 Ruins collisions. Use only without **PS1 Scenery**, which already includes the fix.
 - [Gameplay - Palette des sabres](Gameplay%20-%20Palette%20des%20sabres/) — Cycle through seven blade colors for the seven playable lightsaber wielders on GOG Windows Patch 1. Press **K** on the character select screen (**X** on an Xbox controller). Install with Battle Mod Manager **0.1.7** or later. Works with the original menu and **PS1 Character Select R11**.
 - [Levels - Trade Federation Ship Enhancements](Levels%20-%20Trade%20Federation%20Ship%20Enhancements/)
+- [Levels - PS1 Scenery](Levels%20-%20PS1%20Scenery/) — PS1 scenery and textures for 14 worlds, with 11 partially ported collision files. Across all 14 worlds, 381,979 of 394,070 initial PS1 collision triangles match, 12,091 are missing and 32,816 are extra. The new collisions have not been tested in game. Incompatible with **Trade Federation Ship Enhancements** (`fed.fbx`).
 - [Models - PS1 Power-Up](Models%20-%20PS1%20Power-Up/) — camera-facing PS1 sprites for 15 power-up types on GOG Windows Patch 1. Install with Battle Mod Manager; it can be enabled alongside **Fixes - Gameplay and Audio**.
 - [UI - Character Select Background](UI%20-%20Character%20Select%20Background/)
 - [UI - Classic Intro and Menu Colors](UI%20-%20Classic%20Intro%20and%20Menu%20Colors/)
@@ -39,8 +41,14 @@ Use this method for mods that have a `res/` folder at the top level:
 
 To uninstall the mod, close the game, restore your backups, and remove only the files that the mod added.
 
-**Exception:** [Fixes - Gameplay and Audio](Fixes%20-%20Gameplay%20and%20Audio/) includes the AMP, FED audio, Adi Gallia Force, and Ruins fixes for GOG Windows 1.0 Patch 1. It uses `powerbattle-patch.json` to patch `game.exe` and `gungan.cad`. Copying the `files/` folder alone does not apply those fixes; use Battle Mod Manager to install this pack.
-The pack also replaces `res/level/W3D/ruins.j3d` with the edited Ruins level collisions.
+**Exception:** [Fixes - Gameplay and Audio](Fixes%20-%20Gameplay%20and%20Audio/) keeps the AMP, FED audio and Adi Gallia Force fixes and the Ruins sound for GOG Windows 1.0 Patch 1. Use Battle Mod Manager: `powerbattle-patch.json` patches `game.exe` and `gungan.cad`. The updated pack works with either collision option.
+
+**Levels - PS1 Scenery (v8r4b)** requires Battle Mod Manager for GOG Windows 1.0 Patch 1. The pack adds destructible consoles aboard the Trade Federation ship. Console destruction was tested with **PS1 Character Select R11** across consecutive solo, co-op and solo games without restarting.
+
+**Upgrading from the bundled Ruins fix:**
+
+- Without Scenery, enable **Fixes - RUINS 2025** before updating **Fixes - Gameplay and Audio** to keep the previous behavior.
+- With Scenery, update **Fixes - Gameplay and Audio** first, then **Levels - PS1 Scenery**. Leave **Fixes - RUINS 2025** disabled: the two collision options conflict only on `res/level/W3D/ruins.j3d`.
 
 **Models - PS1 Power-Up** also requires the manager: its patch connects the game to the sprite renderer. It replaces the former checkpoint-only pack under the same name. If you manually installed the old `res/MODEL/check.bmd`, restore the original model from your backup first.
 
