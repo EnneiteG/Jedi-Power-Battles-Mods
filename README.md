@@ -10,12 +10,12 @@ This repository contains mods for the game, with one folder per mod.
 - [Fixes - RUINS 2025](Fixes%20-%20RUINS%202025/) — Standalone jump fix for the 2025 Ruins collisions. Use only without **PS1 Scenery**, which already includes the fix.
 - [Gameplay - Saber Color Selection](Gameplay%20-%20Saber%20Color%20Selection/) — Extends the existing lightsaber color selection so every playable lightsaber wielder can use all seven colors.
 - [Levels - Trade Federation Ship Enhancements](Levels%20-%20Trade%20Federation%20Ship%20Enhancements/)
-- [Levels - PS1 Scenery](Levels%20-%20PS1%20Scenery/) — PS1 scenery and textures for 14 worlds, with 11 partially ported collision files. Across all 14 worlds, 381,979 of 394,070 initial PS1 collision triangles match, 12,091 are missing and 32,816 are extra. The new collisions have not been tested in game. Incompatible with **Trade Federation Ship Enhancements** (`fed.fbx`).
+- [Levels - PS1 Scenery](Levels%20-%20PS1%20Scenery/) — PS1 scenery and textures for 14 worlds. Restores PS1 collisions in the swamp and ten other worlds. The swamp was tested in game; the other ten still need playtesting. Incompatible with **Trade Federation Ship Enhancements** (`fed.fbx`).
 - [Models - PS1 Power-Up](Models%20-%20PS1%20Power-Up/) — camera-facing PS1 sprites for 15 power-up types on GOG Windows Patch 1. Install with Battle Mod Manager; it can be enabled alongside **Fixes - Gameplay and Audio**.
 - [UI - Character Select Background](UI%20-%20Character%20Select%20Background/)
 - [UI - Classic Intro and Menu Colors](UI%20-%20Classic%20Intro%20and%20Menu%20Colors/)
 - [UI - Enhanced Interface](UI%20-%20Enhanced%20Interface/)
-- [UI - PS1 Character Select](UI%20-%20PS1%20Character%20Select/) — Replaces the character selection screen with a PS1-style view.
+- [UI - PS1 Character Select](UI%20-%20PS1%20Character%20Select/) — PS1-style character selection with previews of all 12 characters unlockable in New Game+.
 
 Battle Mod Manager uses folder names to identify mods. If you already have one of these mods active under its old name, uninstall the old entry in the manager before installing the renamed one.
 

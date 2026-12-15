@@ -1,6 +1,7 @@
 # PS1 Character Select
 
 - Replaces the character selection screen with a PS1-style view.
+- Shows the models of all 12 characters unlocked in New Game+.
 
 ![The five Jedi in the Council chamber](previews/council.jpg)
 
@@ -8,4 +9,4 @@
 
 ## Version
 
-R11
+R12

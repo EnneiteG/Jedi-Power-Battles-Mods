@@ -10,12 +10,12 @@ Ce dépôt rassemble les mods du jeu, à raison d’un dossier par mod.
 - [Fixes - RUINS 2025](Fixes%20-%20RUINS%202025/) : correctif de saut autonome pour les collisions de Ruins 2025. À utiliser uniquement sans **PS1 Scenery**, qui intègre déjà ce correctif.
 - [Gameplay - Saber Color Selection](Gameplay%20-%20Saber%20Color%20Selection/) : étend le choix de couleurs existant aux sept couleurs pour tous les personnages jouables équipés d’un sabre laser.
 - [Levels - Trade Federation Ship Enhancements](Levels%20-%20Trade%20Federation%20Ship%20Enhancements/) : améliorations du vaisseau de la Fédération du commerce.
-- [Levels - PS1 Scenery](Levels%20-%20PS1%20Scenery/) : décors et textures PS1 de 14 mondes, avec 11 fichiers de collision partiellement portés. Sur les 14 mondes, 381 979 des 394 070 triangles de collision initiaux PS1 concordent, 12 091 manquent et 32 816 sont supplémentaires. Ces collisions restent à valider en jeu. Incompatible avec **Trade Federation Ship Enhancements** (`fed.fbx`).
+- [Levels - PS1 Scenery](Levels%20-%20PS1%20Scenery/) : décors et textures PS1 de 14 mondes. Les collisions PS1 ont été rétablies dans le marais et dix autres mondes. Le marais a été validé en jeu, les dix autres restent à tester. Incompatible avec **Trade Federation Ship Enhancements** (`fed.fbx`).
 - [Models - PS1 Power-Up](Models%20-%20PS1%20Power-Up/) : sprites PS1 face caméra pour 15 types de bonus sur GOG Windows Patch 1. À installer avec Battle Mod Manager ; il peut être activé en même temps que **Fixes - Gameplay and Audio**.
 - [UI - Character Select Background](UI%20-%20Character%20Select%20Background/) : fond de sélection des personnages.
 - [UI - Classic Intro and Menu Colors](UI%20-%20Classic%20Intro%20and%20Menu%20Colors/) : couleurs classiques de l’intro et du menu.
 - [UI - Enhanced Interface](UI%20-%20Enhanced%20Interface/) : interface améliorée.
-- [UI - PS1 Character Select](UI%20-%20PS1%20Character%20Select/) : remplace l’écran de sélection des personnages par une vue inspirée de la version PS1.
+- [UI - PS1 Character Select](UI%20-%20PS1%20Character%20Select/) : écran de sélection inspiré de la PS1, avec les modèles des 12 personnages à débloquer en Nouvelle Partie +.
 
 Battle Mod Manager identifie les mods par leur nom de dossier. Si l’un de ces mods est déjà actif sous son ancien nom, désinstallez l’ancienne entrée dans le gestionnaire avant d’installer la nouvelle.
 
